@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FITLIFE brings your fitness goals, nutrition, workouts, and progress into one place.">
+  <meta name="fitlife-auth-api" content="http://127.0.0.1:5001/api/auth">
+  <title>FITLIFE | Fitness &amp; Nutrition</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="site-sidebar" aria-label="FITLIFE sections">
+    <a class="brand" href="#home" aria-label="FITLIFE home"><span class="brand-mark">F</span> FITLIFE</a>
+    <p class="sidebar-label">YOUR FITNESS SPACE</p>
+    <nav class="side-nav" aria-label="Section navigation">
+      <button type="button" data-page="home" aria-current="page"><span>⌂</span> Overview</button>
+      <button type="button" data-page="features"><span>✳</span> Features</button>
+      <button type="button" data-page="body-analysis"><span>◉</span> Body analysis</button>
+      <button type="button" data-page="fitness-goals"><span>◎</span> Fitness goals</button>
+      <button type="button" data-page="nutrition-tracker"><span>◌</span> Nutrition tracker</button>
+      <button type="button" data-page="indian-diet"><span>⌁</span> Indian diet planner</button>
+      <button type="button" data-page="workout-planner"><span>↗</span> Workout planner</button>
+      <button type="button" data-page="exercise-library"><span>▤</span> Exercise library</button>
+      <button type="button" data-page="account-settings"><span>⚙</span> Account &amp; settings</button>
+    </nav>
+    <div class="sidebar-note"><span>✳</span><p>One step at a time.<br><b>Your pace, your plan.</b></p></div>
+  </aside>
+
+  <header class="site-header">
+    <p class="header-caption">FITLIFE <span>/</span> YOUR FITNESS JOURNEY</p>
+    <a class="header-button" href="#body-analysis">Get started <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="app-content">
+    <p class="data-sync-status" id="data-sync-status" role="status" aria-live="polite">Guest mode: changes are temporary and are not saved. Sign in to sync them.</p>
+    <div class="page-view is-active" data-page-view="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> YOUR PERSONAL FITNESS COMPANION</p>
+        <h1>Small steps.<br><span>Stronger you.</span></h1>
+        <p class="hero-description">A clear place to plan your workouts, make smarter food choices, and keep track of the progress that matters.</p>
+        <a class="primary-button" href="#body-analysis">Explore your plan <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="note-icon">✳</span> Built around your goals, routine, and food preferences.</div>
+      </div>
+      <div class="hero-art" aria-label="Fitness dashboard preview">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="hero-card">
+          <div class="hero-card-top"><span>YOUR WEEK</span><span class="live-pill">● ON TRACK</span></div>
+          <div class="hero-card-title">Consistency<br>looks good on you.</div>
+          <div class="week-bars" aria-label="Example weekly activity">
+            <div><i style="height:48%"></i><span>M</span></div>
+            <div><i style="height:74%"></i><span>T</span></div>
+            <div><i style="height:60%"></i><span>W</span></div>
+            <div><i style="height:88%"></i><span>T</span></div>
+            <div><i style="height:55%"></i><span>F</span></div>
+            <div><i style="height:96%"></i><span>S</span></div>
+            <div><i style="height:35%"></i><span>S</span></div>
+          </div>
+          <div class="hero-card-footer"><span>Every workout counts</span><span>✦</span></div>
+        </div>
+        <div class="floating-tag tag-top"><span>↗</span> YOUR PACE, YOUR PLAN</div>
+        <div class="floating-tag tag-bottom"><span>✳</span> EAT WELL. MOVE OFTEN.</div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="FITLIFE approach">
+      <span>PERSONAL, NOT COMPLICATED</span><span>✳</span><span>INDIAN FOOD FRIENDLY</span><span>✳</span><span>PROGRESS AT YOUR PACE</span>
+    </section>
+    </div>
+
+    <section class="section features-section page-view" data-page-view="features">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR FITNESS TOOLKIT</p><h2>Everything has<br>a place.</h2></div>
+        <p>Select a card to open that part of your fitness space.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-number">01</span><h3>Account &amp; dashboard</h3><ul><li>Gmail-verified registration</li><li>Password sign-in without OTP</li><li>Email code password reset</li></ul><button class="card-action" type="button" data-open-page="account-settings">Open section <span>↗</span></button></article>
+        <article class="feature-card feature-card-lime"><span class="feature-number">02</span><h3>Fitness goals</h3><ul><li>Choose a goal that fits you</li><li>Muscle gain, fat loss, or fitness</li><li>Plans tailored to your routine</li></ul><button class="card-action" type="button" data-open-page="fitness-goals">Open section <span>↗</span></button></article>
+        <article class="feature-card feature-card-dark"><span class="feature-number">03</span><h3>Nutrition tracker</h3><ul><li>Calories and daily macros</li><li>Food and water logging (planned)</li><li>Daily and weekly reports (planned)</li></ul><button class="card-action" type="button" data-open-page="nutrition-tracker">Open section <span>↗</span></button></article>
+        <article class="feature-card feature-card-lime"><span class="feature-number">04</span><h3>Indian diet planner</h3><ul><li>Vegetarian and non-vegetarian meals</li><li>Ideas for every part of the day</li><li>Goal-based plans (planned)</li></ul><button class="card-action" type="button" data-open-page="indian-diet">Open section <span>↗</span></button></article>
+        <article class="feature-card"><span class="feature-number">05</span><h3>Workout planner</h3><ul><li>Workout split by gym days</li><li>Beginner-friendly weekly structure</li><li>Exercise details (planned)</li></ul><button class="card-action" type="button" data-open-page="workout-planner">Open section <span>↗</span></button></article>
+        <article class="feature-card feature-card-dark"><span class="feature-number">06</span><h3>Exercise library</h3><ul><li>Barbell, dumbbell, and machine exercises</li><li>Filter by equipment and muscle group</li><li>Instructions, sets, reps, and levels</li></ul><button class="card-action" type="button" data-open-page="exercise-library">Open section <span>↗</span></button></article>
+        <article class="feature-card stack-card"><span class="feature-number">07</span><h3>Account &amp; settings</h3><ul><li>Personal details and preferences</li><li>Fitness profile management</li><li>Account tools (planned)</li></ul><button class="card-action" type="button" data-open-page="account-settings">Open section <span>↗</span></button></article>
+      </div>
+    </section>
+
+    <section class="section tools-section page-view" data-page-view="body-analysis">
+      <div class="tool-copy">
+        <p class="eyebrow">01 / BODY ANALYSIS</p>
+        <h2>Start with<br>your baseline.</h2>
+        <p>Enter a few details to get an estimate of your BMI, daily energy needs, and BMR. These general estimates are for informational purposes, not medical advice.</p>
+        <div class="tool-points"><span>✓ No complicated setup</span><span>✓ Calculated by the Python backend</span></div>
+      </div>
+      <form class="tool-panel" id="analysis-form">
+        <div class="panel-heading"><div><span class="panel-icon">⌁</span><h3>Your details</h3></div><span class="panel-step">BODY PROFILE</span></div>
+        <div class="form-grid">
+          <label>Age <span>years</span><input name="age" type="number" min="15" max="100" placeholder="25" required></label>
+          <label>Sex for BMR estimate<select name="sex" required><option value="male">Male</option><option value="female">Female</option></select></label>
+          <label>Height <span>cm</span><input name="height_cm" type="number" min="100" max="250" step="0.1" placeholder="170" required></label>
+          <label>Current weight <span>kg</span><input name="weight_kg" type="number" min="30" max="300" step="0.1" placeholder="70" required></label>
+          <label class="form-wide">Activity level<select name="activity_level" required><option value="sedentary">Mostly sitting</option><option value="light">Lightly active</option><option value="moderate" selected>Moderately active</option><option value="active">Very active</option><option value="very_active">Extra active</option></select></label>
+        </div>
+        <button class="primary-button form-button" type="submit">Calculate estimates <span aria-hidden="true">↗</span></button>
+        <p class="form-message" id="analysis-message" role="status"></p>
+        <div class="result-grid" id="analysis-results" hidden aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="section module-view page-view" data-page-view="fitness-goals">
+      <div class="module-heading"><p class="eyebrow">YOUR DIRECTION</p><h2>Choose a goal<br>that feels right.</h2><p>Select how you describe your current physique and the physique you are working toward. Enter your details to estimate daily calories and macros.</p></div>
+      <div class="goal-planner-layout">
+        <form class="goal-target-form" id="goal-target-form">
+          <div class="goal-form-grid">
+            <label>Current physique
+              <select name="current_physique" required>
+                <option value="lean">Lean build</option>
+                <option value="average" selected>Average build</option>
+                <option value="athletic">Athletic build</option>
+                <option value="muscular">Muscular build</option>
+                <option value="prefer_not_to_say">Prefer not to say</option>
+              </select>
+            </label>
+            <label>Goal physique
+              <select name="target_physique" required>
+                <option value="lean">Lean</option>
+                <option value="athletic" selected>Athletic</option>
+                <option value="muscular">Muscular</option>
+                <option value="general_fitness">General fitness</option>
+              </select>
+            </label>
+            <label>Goal focus
+              <select name="goal_focus" required>
+                <option value="auto" selected>Match my physique goal</option>
+                <option value="fat_loss">Lose fat</option>
+                <option value="muscle_gain">Build muscle</option>
+                <option value="recomposition">Body recomposition</option>
+                <option value="maintain">Maintain / general fitness</option>
+              </select>
+            </label>
+            <label>Age <span>years</span>
+              <input name="age" type="number" min="15" max="100" placeholder="25" required>
+            </label>
+            <label>Sex for BMR estimate
+              <select name="sex" required><option value="male">Male</option><option value="female">Female</option></select>
+            </label>
+            <label>Height <span>cm</span>
+              <input name="height_cm" type="number" min="100" max="250" step="0.1" placeholder="170" required>
+            </label>
+            <label>Current weight <span>kg</span>
+              <input name="weight_kg" type="number" min="30" max="300" step="0.1" placeholder="70" required>
+            </label>
+            <label>Activity level
+              <select name="activity_level" required>
+                <option value="sedentary">Mostly sitting</option>
+                <option value="light">Lightly active</option>
+                <option value="moderate" selected>Moderately active</option>
+                <option value="active">Very active</option>
+                <option value="very_active">Extra active</option>
+              </select>
+            </label>
+          </div>
+          <button class="primary-button goal-submit" type="submit">Calculate daily targets <span aria-hidden="true">↗</span></button>
+          <p class="goal-form-message" id="goal-form-message" role="status" aria-live="polite"></p>
+        </form>
+        <section class="goal-target-panel" aria-live="polite" aria-labelledby="goal-target-heading">
+          <p class="eyebrow">PERSONAL DAILY ESTIMATE</p>
+          <h3 id="goal-target-heading">Your starting targets</h3>
+          <p class="goal-placeholder" id="goal-placeholder">Fill in your details and select Calculate to see your daily calorie and macro estimates.</p>
+          <div id="goal-target-results" hidden></div>
+        </section>
+      </div>
+      <p class="planned-note">Physique choices describe personal preferences, not medical body-type categories. Estimates are for general information, not medical advice.</p>
+    </section>
+
+    <section class="section module-view page-view" data-page-view="nutrition-tracker">
+      <div class="module-heading"><p class="eyebrow">DAILY FOOD &amp; HYDRATION</p><h2>Nutrition tracker.</h2><p>Log your daily macros, review the 7-day graph, and check progress against your targets.</p></div>
+      <section class="daily-goal-panel" aria-labelledby="daily-goal-heading">
+        <div class="daily-goal-empty" id="daily-goal-empty">
+          <div><p class="eyebrow">DAILY GOALS</p><h3 id="daily-goal-heading">Set your daily targets</h3><p id="daily-goal-empty-message">Calculate a goal in Fitness Goals to compare your daily intake here.</p></div>
+          <button class="secondary-button" type="button" data-open-page="fitness-goals">Set my goals <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="daily-goal-content" id="daily-goal-content" hidden>
+          <section class="calorie-goal-card" aria-label="Daily calorie goal">
+            <div class="calorie-goal-heading"><span>CALORIE GOAL</span><span class="goal-hit-badge" id="calorie-goal-badge">IN PROGRESS</span></div>
+            <p class="calorie-totals"><strong id="calorie-intake-value">0</strong><span> / <b id="calorie-target-value">0</b> kcal</span></p>
+            <progress class="goal-progress-meter calorie-progress-meter" id="calorie-goal-progress" max="100" value="0" aria-label="Calories consumed toward daily goal"></progress>
+            <p class="goal-remaining" id="calorie-goal-status"></p>
+          </section>
+          <div class="macro-goal-grid" aria-label="Daily macro goals">
+            <article class="macro-goal-item" data-macro-goal="protein"><span>Protein</span><p><strong data-intake>0 g</strong><small> / <b data-target>0 g</b></small></p><progress class="goal-progress-meter" max="100" value="0" aria-label="Protein goal progress"></progress><small data-status></small></article>
+            <article class="macro-goal-item" data-macro-goal="carbs"><span>Carbs</span><p><strong data-intake>0 g</strong><small> / <b data-target>0 g</b></small></p><progress class="goal-progress-meter" max="100" value="0" aria-label="Carbohydrate goal progress"></progress><small data-status></small></article>
+            <article class="macro-goal-item" data-macro-goal="fats"><span>Fats</span><p><strong data-intake>0 g</strong><small> / <b data-target>0 g</b></small></p><progress class="goal-progress-meter" max="100" value="0" aria-label="Fat goal progress"></progress><small data-status></small></article>
+            <article class="macro-goal-item" data-macro-goal="fiber"><span>Fiber</span><p><strong data-intake>0 g</strong><small> / <b data-target>0 g</b></small></p><progress class="goal-progress-meter" max="100" value="0" aria-label="Fiber goal progress"></progress><small data-status></small></article>
+          </div>
+          <p class="daily-goal-summary" id="daily-goal-summary"></p>
+        </div>
+      </section>
+      <div class="nutrition-layout">
+        <section class="nutrition-chart-panel" aria-labelledby="macro-chart-heading">
+          <div class="nutrition-panel-heading">
+            <div><p class="eyebrow">WEEKLY INTAKE</p><h3 id="macro-chart-heading">Your last 7 days</h3></div>
+            <span class="chart-unit">GRAMS / DAY</span>
+          </div>
+          <div class="chart-legend" aria-label="Chart legend">
+            <span><i class="legend-protein"></i>Protein</span>
+            <span><i class="legend-carbs"></i>Carbs</span>
+            <span><i class="legend-fats"></i>Fats</span>
+            <span><i class="legend-fiber"></i>Fiber</span>
+          </div>
+          <p class="chart-empty-message" id="chart-empty-message">Log your daily intake to see it here.</p>
+          <svg class="macro-chart" id="macro-chart" viewBox="0 0 760 280" role="img" aria-labelledby="macro-chart-heading macro-chart-description">
+            <desc id="macro-chart-description">Daily protein, carbohydrate, fat, and fiber intake for the last seven days, measured in grams.</desc>
+          </svg>
+        </section>
+        <form class="nutrition-log-panel" id="nutrition-form">
+          <p class="eyebrow">ADD YOUR TOTALS</p>
+          <h3>Log a day</h3>
+          <label class="date-field">Date<input name="date" id="nutrition-date" type="date" required></label>
+          <div class="macro-input-grid">
+            <label>Protein <span>g</span><input name="protein" type="number" min="0" max="1000" step="0.1" placeholder="0" required></label>
+            <label>Carbs <span>g</span><input name="carbs" type="number" min="0" max="1000" step="0.1" placeholder="0" required></label>
+            <label>Fats <span>g</span><input name="fats" type="number" min="0" max="1000" step="0.1" placeholder="0" required></label>
+            <label>Fiber <span>g</span><input name="fiber" type="number" min="0" max="1000" step="0.1" placeholder="0" required></label>
+          </div>
+          <button class="primary-button nutrition-save-button" type="submit">Save daily intake <span aria-hidden="true">↗</span></button>
+          <p class="nutrition-message" id="nutrition-message" role="status" aria-live="polite"></p>
+          <p class="storage-note">Entries are saved in this browser only.</p>
+        </form>
+      </div>
+      <p class="planned-note">Calories are estimated from logged protein, carbs, and fats (4, 4, and 9 kcal per gram). Targets are estimates, not medical advice.</p>
+    </section>
+
+    <section class="section module-view page-view" data-page-view="indian-diet">
+      <div class="module-heading"><p class="eyebrow">INDIAN MEAL IDEAS</p><h2>Everyday food,<br>your way.</h2><p>Choose familiar vegetarian or non-vegetarian meal ideas for each part of your day.</p></div>
+      <div class="detail-grid diet-meal-grid">
+        <section class="detail-card diet-meal-card" aria-labelledby="diet-breakfast-heading">
+          <span>MEAL 01 / MORNING</span>
+          <h3 id="diet-breakfast-heading">Breakfast</h3>
+          <p class="diet-meal-timing">Suggested timing: 7:00-9:00 AM</p>
+          <div class="diet-choice-grid">
+            <section class="diet-choice">
+              <h4>Vegetarian</h4>
+              <ul><li>Vegetable poha with curd</li><li>Idli with sambar</li><li>Oats with milk, fruit, and nuts</li></ul>
+            </section>
+            <section class="diet-choice diet-choice-nonveg">
+              <h4>Non-vegetarian</h4>
+              <ul><li>Egg bhurji with whole-wheat roti</li><li>Egg dosa with sambar</li><li>Boiled eggs with vegetable poha</li></ul>
+            </section>
+          </div>
+        </section>
+        <section class="detail-card diet-meal-card" aria-labelledby="diet-lunch-heading">
+          <span>MEAL 02 / MIDDAY</span>
+          <h3 id="diet-lunch-heading">Lunch</h3>
+          <p class="diet-meal-timing">Suggested timing: 12:30-2:30 PM</p>
+          <div class="diet-choice-grid">
+            <section class="diet-choice">
+              <h4>Vegetarian</h4>
+              <ul><li>Rice, dal, sabzi, and curd</li><li>Roti with paneer curry</li><li>Rajma chawal with salad</li></ul>
+            </section>
+            <section class="diet-choice diet-choice-nonveg">
+              <h4>Non-vegetarian</h4>
+              <ul><li>Chicken curry with rice or roti</li><li>Fish curry with rice</li><li>Egg curry with roti</li></ul>
+            </section>
+          </div>
+        </section>
+        <section class="detail-card diet-meal-card" aria-labelledby="diet-preworkout-heading">
+          <span>MEAL 03 / BEFORE TRAINING</span>
+          <h3 id="diet-preworkout-heading">Pre-workout</h3>
+          <p class="diet-meal-timing">Choose a light meal 60-90 minutes before exercise</p>
+          <div class="diet-choice-grid">
+            <section class="diet-choice">
+              <h4>Vegetarian</h4>
+              <ul><li>Banana with curd or yogurt</li><li>A small bowl of vegetable poha</li><li>Banana with a glass of milk</li></ul>
+            </section>
+            <section class="diet-choice diet-choice-nonveg">
+              <h4>Non-vegetarian</h4>
+              <ul><li>Boiled eggs with a banana</li><li>Egg sandwich on whole-wheat bread</li><li>Small chicken sandwich</li></ul>
+            </section>
+          </div>
+        </section>
+        <section class="detail-card diet-meal-card" aria-labelledby="diet-dinner-heading">
+          <span>MEAL 04 / EVENING</span>
+          <h3 id="diet-dinner-heading">Dinner</h3>
+          <p class="diet-meal-timing">Suggested timing: 7:00-9:00 PM</p>
+          <div class="diet-choice-grid">
+            <section class="diet-choice">
+              <h4>Vegetarian</h4>
+              <ul><li>Roti with paneer or tofu and vegetables</li><li>Dal khichdi with curd</li><li>Roti with dal and sabzi</li></ul>
+            </section>
+            <section class="diet-choice diet-choice-nonveg">
+              <h4>Non-vegetarian</h4>
+              <ul><li>Chicken with rice or roti and vegetables</li><li>Fish with rice and vegetables</li><li>Egg curry with roti</li></ul>
+            </section>
+          </div>
+        </section>
+      </div>
+      <p class="planned-note">Meal times are suggestions; adjust them to your routine and workout time. These ideas are not a personalized diet plan.</p>
+    </section>
+
+    <section class="section module-view page-view" data-page-view="exercise-library">
+      <div class="module-heading"><p class="eyebrow">MOVEMENT LIBRARY</p><h2>Train every<br>muscle group.</h2><p>Filter exercises by equipment or target muscle. Open any exercise for form cues, set and rep guidance, rest, and level options.</p></div>
+      <div class="exercise-filters" aria-label="Filter exercises">
+        <label>Search exercises<input id="exercise-search" type="search" placeholder="Try: squat, curl, chest..." autocomplete="off"></label>
+        <label>Equipment
+          <select id="exercise-equipment">
+            <option value="all">All equipment</option>
+            <option value="barbell">Barbell</option>
+            <option value="dumbbell">Dumbbells</option>
+            <option value="smith">Smith machine</option>
+            <option value="cable">Cable machine</option>
+            <option value="machine">Resistance machines</option>
+          </select>
+        </label>
+        <label>Muscle group
+          <select id="exercise-muscle">
+            <option value="all">All muscle groups</option>
+            <option value="chest">Chest</option>
+            <option value="back">Back</option>
+            <option value="shoulders">Shoulders</option>
+            <option value="biceps">Biceps</option>
+            <option value="triceps">Triceps</option>
+            <option value="forearms">Forearms</option>
+            <option value="core">Core</option>
+            <option value="quads">Quadriceps</option>
+            <option value="hamstrings">Hamstrings</option>
+            <option value="glutes">Glutes</option>
+            <option value="calves">Calves</option>
+          </select>
+        </label>
+      </div>
+      <p class="exercise-result-count" id="exercise-result-count" aria-live="polite"></p>
+      <div class="exercise-catalog" id="exercise-results" aria-live="polite"></div>
+      <p class="planned-note">Set and rep ranges are general starting points, not a personalized program. Use a load you can control, keep movements pain-free, and ask a qualified trainer to check unfamiliar equipment or technique.</p>
+    </section>
+
+    <section class="section module-view page-view" data-page-view="account-settings">
+      <div class="module-heading"><p class="eyebrow">YOUR FITLIFE ACCOUNT</p><h2>Sign in or create<br>your account.</h2><p>Sign in to sync body analysis, fitness goals, workout choices, and nutrition logs to your account. Guest entries are temporary. Normal sign-in uses your Gmail and password without an OTP.</p></div>
+      <div class="auth-shell">
+        <p class="auth-feedback" id="auth-feedback" role="status" aria-live="polite"></p>
+        <section class="auth-profile" id="auth-profile" aria-labelledby="auth-profile-heading" hidden>
+          <div class="auth-profile-heading"><div><p class="eyebrow">YOUR ACCOUNT</p><h3 id="auth-profile-heading">Your profile</h3></div><span class="auth-verified-badge">GMAIL VERIFIED</span></div>
+          <p class="auth-welcome">Welcome, <strong id="auth-profile-name"></strong>.</p>
+          <dl class="auth-profile-details"><div><dt>Gmail</dt><dd id="auth-profile-gmail"></dd></div><div><dt>Phone</dt><dd id="auth-profile-phone"></dd></div></dl>
+          <section class="legacy-import-prompt" id="legacy-import-prompt" hidden aria-labelledby="legacy-import-heading">
+            <h4 id="legacy-import-heading">Old browser data found</h4>
+            <p>Previous nutrition logs or daily targets are still stored in this browser. Import them into this account? Nothing is uploaded unless you choose Import.</p>
+            <div class="auth-form-actions"><button class="primary-button" id="legacy-import-confirm" type="button">Import to account</button><button class="secondary-button" id="legacy-import-dismiss" type="button">Not now</button></div>
+          </section>
+          <button class="secondary-button" id="auth-logout" type="button">Sign out</button>
+        </section>
+        <div id="auth-anonymous">
+          <div class="auth-tabs" id="auth-tabs" role="tablist" aria-label="Account options">
+            <button type="button" class="is-selected" data-auth-screen-button="login" role="tab" aria-selected="true">Log in</button>
+            <button type="button" data-auth-screen-button="register" role="tab" aria-selected="false">Create account</button>
+          </div>
+          <form class="auth-form" id="auth-login-form" data-auth-screen="login">
+            <h3>Welcome back</h3>
+            <label for="auth-login-gmail">Gmail address</label>
+            <input id="auth-login-gmail" name="gmail" type="email" autocomplete="username" required>
+            <label for="auth-login-password">Password</label>
+            <input id="auth-login-password" name="password" type="password" autocomplete="current-password" required>
+            <div class="auth-form-actions"><button class="primary-button" type="submit">Log in</button><button class="auth-link-button" id="auth-forgot-open" type="button">Forgot Password?</button></div>
+            <p class="auth-form-note">No OTP is sent during normal login.</p>
+          </form>
+          <form class="auth-form" id="auth-register-form" data-auth-screen="register" hidden>
+            <h3>Create your account</h3>
+            <label for="auth-register-name">Full name</label>
+            <input id="auth-register-name" name="fullName" type="text" maxlength="120" autocomplete="name" required>
+            <label for="auth-register-gmail">Gmail address</label>
+            <input id="auth-register-gmail" name="gmail" type="email" autocomplete="email" required>
+            <label for="auth-register-phone">Phone number</label>
+            <input id="auth-register-phone" name="phone" type="tel" inputmode="tel" pattern="\+?[1-9][0-9]{6,14}" autocomplete="tel" placeholder="+919876543210" required>
+            <label for="auth-register-password">Password <span>at least 12 characters</span></label>
+            <input id="auth-register-password" name="password" type="password" minlength="12" maxlength="72" autocomplete="new-password" required>
+            <button class="primary-button auth-submit" type="submit">Send verification code</button>
+            <p class="auth-form-note">Your account is created only after the Gmail code is verified.</p>
+          </form>
+          <form class="auth-form" id="auth-register-otp-form" data-auth-screen="register-otp" hidden>
+            <h3>Verify your Gmail</h3>
+            <p class="auth-screen-hint" id="auth-register-otp-hint"></p>
+            <label for="auth-register-otp">6-digit verification code</label>
+            <input id="auth-register-otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required>
+            <div class="auth-form-actions"><button class="primary-button" type="submit">Verify and create account</button><button class="auth-link-button" id="auth-register-back" type="button">Back to details</button></div>
+          </form>
+          <form class="auth-form" id="auth-forgot-form" data-auth-screen="forgot" hidden>
+            <h3>Reset your password</h3>
+            <p class="auth-screen-hint">Enter your registered Gmail. If it has an account, we will email a code that expires in 5 minutes.</p>
+            <label for="auth-forgot-gmail">Gmail address</label>
+            <input id="auth-forgot-gmail" name="gmail" type="email" autocomplete="email" required>
+            <div class="auth-form-actions"><button class="primary-button" type="submit">Send reset code</button><button class="auth-link-button" data-auth-back-to-login type="button">Back to login</button></div>
+          </form>
+          <form class="auth-form" id="auth-reset-otp-form" data-auth-screen="reset-otp" hidden>
+            <h3>Enter your reset code</h3>
+            <p class="auth-screen-hint" id="auth-reset-otp-hint"></p>
+            <label for="auth-reset-otp">6-digit verification code</label>
+            <input id="auth-reset-otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required>
+            <div class="auth-form-actions"><button class="primary-button" type="submit">Verify code</button><button class="auth-link-button" id="auth-reset-resend" type="button">Request another code</button><button class="auth-link-button" data-auth-back-to-login type="button">Back to login</button></div>
+          </form>
+          <form class="auth-form" id="auth-reset-password-form" data-auth-screen="reset-password" hidden>
+            <h3>Choose a new password</h3>
+            <label for="auth-new-password">New password <span>at least 12 characters</span></label>
+            <input id="auth-new-password" name="password" type="password" minlength="12" maxlength="72" autocomplete="new-password" required>
+            <label for="auth-confirm-password">Confirm new password</label>
+            <input id="auth-confirm-password" name="confirmPassword" type="password" minlength="12" maxlength="72" autocomplete="new-password" required>
+            <div class="auth-form-actions"><button class="primary-button" type="submit">Reset password</button><button class="auth-link-button" data-auth-back-to-login type="button">Cancel</button></div>
+          </form>
+          <p class="auth-service-note">Account data and sessions are handled by the FITLIFE authentication service.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section module-view page-view" data-page-view="workout-planner">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / WORKOUT PLANNER</p><h2>Your week,<br>your split.</h2></div>
+        <p>Choose how many days you can train. FITLIFE will match you with a simple gym split to get started.</p>
+      </div>
+      <div class="workout-layout">
+        <div class="day-picker">
+          <label for="gym-days">Gym days per week</label>
+          <select id="gym-days"><option value="2">2 days</option><option value="3" selected>3 days</option><option value="4">4 days</option><option value="5">5 days</option><option value="6">6 days</option></select>
+          <p>Pick a routine that fits your schedule. Rest and recovery matter, too.</p>
+          <button class="secondary-button" id="generate-split" type="button">Build my split <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="split-result" id="split-result" aria-live="polite">
+          <div class="split-header"><span>YOUR STARTER SPLIT</span><span class="split-days">3 DAYS / WEEK</span></div>
+          <h3>Push, Pull, Legs</h3>
+          <div class="split-days-list"><div><span>01</span> Push</div><div><span>02</span> Pull</div><div><span>03</span> Legs</div></div>
+          <p class="split-note">A sample split only. Adjust exercises and intensity to your experience and ability.</p>
+        </div>
+      </div>
+      <div class="split-reference"><span>2 days <b>Full body</b></span><span>3 days <b>Push · Pull · Legs</b></span><span>4 days <b>Upper · Lower × 2</b></span><span>5 days <b>PPL · Upper · Lower</b></span><span>6 days <b>PPL · PPL</b></span></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">F</span> FITLIFE</a><span>Made for steady progress, not perfection.</span><a href="#features">Back to top ↑</a></footer>
+</body>
+</html>
